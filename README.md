@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/branding/aura-logo1.png" alt="AURA Logo" width="100%">
+  <img src="assets/branding/aura-logo1.png" alt="AURA Logo" width="180">
 </p>
 
 <h1 align="center">AURA</h1>
